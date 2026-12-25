@@ -8,6 +8,7 @@ A Rock Paper Scissors game built with HTML, CSS and vanilla JavaScript.
 - Live scoreboard for you and the computer
 - Instant result message for win, loss or draw
 - Color-coded round feedback
+- Works entirely in the browser — no build step, no dependencies
 
 ## Run locally
 
